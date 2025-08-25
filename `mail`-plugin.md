@@ -288,11 +288,12 @@ except HTTPError as e:
     send_mail(case_name="case_x", case_value=case_value)
 ```
 
-## Email alert in action
+## Email delivery in action
 
 Let's assume we have a case setup with `bill-teams teams info` as `target_command` for any log with `ERROR`. `elapi bill-teams teams info` command simply downloads all user data which should work with any eLab server, and doesn't require any UHD-specific environment setup. Running `elapi bill-teams teams info` will display a progress bar of downloaded data which we will interrupt with a `CTRL + C`.
 
-<img width="2336" height="256" alt="Screenshot 2025-07-19 at 11 47 40 PM" src="https://github.com/user-attachments/assets/d322fb8d-292d-4c16-a590-5c898eef8c98" />
+<img alt="elAPI email trigger screenshot" src="https://github.com/user-attachments/assets/2dc0df3e-0d91-41f3-af28-4040da641a70" />
+
 
 The interruption caused the plugin command to quit with an `ERROR` which triggered the defined case. The email should show up in the inbox shortly.
 
