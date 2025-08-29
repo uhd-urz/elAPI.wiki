@@ -56,16 +56,15 @@ plugins:
             - "Alexander Haller <alexander.haller@urz.uni-heidelberg.de›"
             - "Mahadi Xion <mahadi.xion@urz.uni-heidelberg.de>"
           From: "URZ No-Reply <no-reply@elabftw.uni-heidelberg.de>"
-        Subject: "Billing Successful in elabftw.uni-heidelberg.de"
-    case_test:
-      body: "~/email_messages/test.j2"
-      headers:
-        To:
-          - "Alexander Haller <alexander.haller@urz.uni-heidelberg.de>"
-          - "Mahadi Xion <mahadi.xion@urz.uni-heidelberg.de>"
-        From: "URZ No-Reply <no-reply@elabftw.uni-heidelberg.de>"
-        Subject: "This is a test email"
-
+          Subject: "Billing Successful in elabftw.uni-heidelberg.de"
+      case_test:
+        body: "~/email_messages/test.j2"
+        headers:
+          To:
+            - "Alexander Haller <alexander.haller@urz.uni-heidelberg.de>"
+            - "Mahadi Xion <mahadi.xion@urz.uni-heidelberg.de>"
+          From: "URZ No-Reply <no-reply@elabftw.uni-heidelberg.de>"
+          Subject: "This is a test email"
 
 ```
 
